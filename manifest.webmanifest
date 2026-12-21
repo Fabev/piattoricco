@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "PiattoRicco · il conto del tavolo",
+  "short_name": "PiattoRicco",
+  "description": "Gestisci piatto, puntate e saldi delle serate a carte. A fine serata ti dice chi deve pagare chi.",
+  "lang": "it",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#0b1a12",
+  "theme_color": "#0b1a12",
+  "categories": ["games", "entertainment", "utilities"],
+  "launch_handler": { "client_mode": ["navigate-existing", "auto"] },
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Nuova sessione", "short_name": "Nuova", "url": "./?action=new", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Le mie sessioni", "short_name": "Storico", "url": "./", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "screenshots": [
+    { "src": "icons/screen-narrow.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Il tavolo verde con piatto, saldi e pulsanti di gioco" }
+  ]
+}
